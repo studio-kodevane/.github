@@ -1,5 +1,5 @@
 <a href="https://www.youtube.com/watch?v=xoHg4armQvo">
-  <img src="./meet-kodevane.jpg" alt="Kodevane: software and the AI agents that run it. Watch the 10-minute studio intro, with an AI dental receptionist and a website-operating agent shown working." width="100%">
+  <img src="https://raw.githubusercontent.com/studio-kodevane/.github/main/profile/meet-kodevane.jpg" alt="Kodevane: software and the AI agents that run it. Watch the 10-minute studio intro, with an AI dental receptionist and a website-operating agent shown working." width="100%">
 </a>
 
 ## We build the software and the agents that run what's next
